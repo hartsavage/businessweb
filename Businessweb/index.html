@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RyanHarts Devs | Smart Websites for Kenyan Businesses</title>
+  <style>
+    :root {
+      --primary: #8b00ff;
+      --dark: #0a0a0a;
+      --gray: #1a1a1a;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--dark);
+      color: white;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background: rgba(10, 10, 10, 0.95);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #333;
+    }
+    
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    
+    .logo img {
+      width: 50px;
+      height: 50px;
+    }
+    
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(135deg, #0a0a0a, #1a0033);
+      text-align: center;
+      padding: 100px 20px 80px;
+    }
+    
+    .hero h1 {
+      font-size: 3.2rem;
+      margin-bottom: 20px;
+      line-height: 1.1;
+    }
+    
+    .hero p {
+      font-size: 1.3rem;
+      max-width: 700px;
+      margin: 0 auto 40px;
+      opacity: 0.9;
+    }
+    
+    .btn {
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+      margin: 10px;
+      transition: all 0.3s;
+    }
+    
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      border: none;
+    }
+    
+    .btn-primary:hover {
+      background: #a020ff;
+      transform: translateY(-3px);
+    }
+    
+    .btn-secondary {
+      background: transparent;
+      color: white;
+      border: 2px solid #555;
+    }
+    
+    /* Pricing Section */
+    .pricing {
+      padding: 100px 20px;
+      background: var(--gray);
+    }
+    
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 60px;
+    }
+    
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 30px;
+    }
+    
+    .card {
+      background: #111;
+      border-radius: 20px;
+      padding: 40px 30px;
+      border: 2px solid #222;
+      transition: all 0.4s;
+      position: relative;
+    }
+    
+    .card:hover {
+      transform: translateY(-15px);
+      border-color: var(--primary);
+    }
+    
+    .most-popular {
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--primary);
+      color: white;
+      padding: 8px 25px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+    
+    .price {
+      font-size: 3rem;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+    
+    .card ul {
+      list-style: none;
+      margin: 30px 0;
+    }
+    
+    .card ul li {
+      padding: 12px 0;
+      border-bottom: 1px solid #222;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    
+    .card ul li::before {
+      content: "✓";
+      color: #00ff88;
+      font-weight: bold;
+    }
+    
+    /* Footer */
+    footer {
+      background: #0a0a0a;
+      padding: 80px 20px 40px;
+      text-align: center;
+    }
+    
+    .footer-logo {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    
+    .quick-links {
+      margin: 40px 0;
+    }
+    
+    .quick-links h3 {
+      margin-bottom: 20px;
+      color: #aaa;
+    }
+    
+    .quick-links a {
+      color: #ccc;
+      text-decoration: none;
+      display: block;
+      padding: 8px 0;
+    }
+    
+    .contact-info {
+      margin: 30px 0;
+      font-size: 1.1rem;
+    }
+    
+    .social-icons a {
+      color: #aaa;
+      font-size: 1.8rem;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">
+          <span style="font-size:40px;">🦁</span>
+          <div>
+            RyanHarts Devs<br>
+            <small style="font-size:14px; opacity:0.7;">Beyond Code</small>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1>Smart, reliable websites<br>for Kenyan businesses.</h1>
+      <p>Struggling with an outdated site? Losing sales because customers can’t order online?<br>
+      From simple landing pages to full e-commerce stores, we build affordable, easy-to-use websites that help your business grow.</p>
+      
+      <a href="https://wa.me/254731307506" class="btn btn-primary" target="_blank">
+        💬 Chat on WhatsApp
+      </a>
+      <a href="#pricing" class="btn btn-secondary">See Pricing</a>
+      
+      <p style="margin-top: 40px; font-size: 1.1rem; opacity: 0.8;">
+        Includes a <strong>Free 15-Min Consultation!</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2 class="section-title">Simple, Transparent Pricing</h2>
+      <p style="text-align:center; max-width:700px; margin:0 auto 50px; opacity:0.8;">
+        Choose a plan that works for you.
+      </p>
+
+      <div class="pricing-grid">
+
+        <!-- Starter -->
+        <div class="card">
+          <h3>Starter</h3>
+          <p style="opacity:0.7;">Ideal for small businesses or personal websites.</p>
+          <div class="price">KES 30,000</div>
+          <ul>
+            <li>5 Page Custom Website</li>
+            <li>Mobile Responsive Design</li>
+            <li>Contact Form & Basic SEO</li>
+            <li>Social Media Integration</li>
+            <li>Basic Security Setup</li>
+            <li>1 Month Maintenance & Support</li>
+            <li>2 Free Revisions</li>
+          </ul>
+          <a href="https://wa.me/254731307506" class="btn btn-primary" style="width:100%; text-align:center;" target="_blank">
+            Get Quote
+          </a>
+        </div>
+
+        <!-- Business (Most Popular) -->
+        <div class="card" style="border-color: var(--primary); position:relative;">
+          <div class="most-popular">Most Popular</div>
+          <h3>Business</h3>
+          <p style="opacity:0.7;">Optimized for growing SMEs and service businesses.</p>
+          <div class="price">KES 60,000</div>
+          <ul>
+            <li>Everything in Starter</li>
+            <li>Up to 10 Pages with Blog</li>
+            <li>CMS Integration</li>
+            <li>Advanced SEO & Analytics</li>
+            <li>Social Media & Marketing Tools</li>
+            <li>Enhanced Security Features</li>
+            <li>3 Months Maintenance & Support</li>
+            <li>10 Free Revisions</li>
+          </ul>
+          <a href="https://wa.me/254731307506" class="btn btn-primary" style="width:100%; text-align:center;" target="_blank">
+            Get Quote
+          </a>
+        </div>
+
+        <!-- Scale -->
+        <div class="card">
+          <h3>Scale</h3>
+          <p style="opacity:0.7;">Comprehensive solution for businesses needing e-commerce & payments.</p>
+          <div class="price">KES 80,000</div>
+          <ul>
+            <li>Full E-commerce Store (Unlimited Products)</li>
+            <li>M-Pesa & Card Payments Integration</li>
+            <li>Advanced Marketing & Automation Tools</li>
+            <li>CRM Integration</li>
+            <li>Premium Security & Backup System</li>
+            <li>1 Year Priority Support</li>
+            <li>Unlimited Revisions</li>
+          </ul>
+          <a href="https://wa.me/254731307506" class="btn btn-primary" style="width:100%; text-align:center;" target="_blank">
+            Get Quote
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-logo">
+        <span style="font-size:60px;">🦁</span><br>
+        RyanHarts Devs<br>
+        <small>Beyond Code</small>
+      </div>
+      
+      <p>Building the future of Kenyan business, one line of code at a time.</p>
+
+      <div class="quick-links">
+        <h3>Quick Links</h3>
+        <a href="#">Our Story</a>
+        <a href="#">Why Us</a>
+        <a href="#">Process</a>
+        <a href="#">Tech Stack</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="contact-info">
+        <strong>Contact Us</strong><br><br>
+        <a href="mailto:hartsdavid85@gmail.com" style="color:#8b00ff;">hartsdavid85@gmail.com</a><br><br>
+        <a href="tel:0731307506" style="color:#8b00ff; font-size:1.3rem;">0731 307 506</a>
+      </div>
+
+      <div class="social-icons" style="margin: 40px 0;">
+        <a href="#">📘</a>
+        <a href="#">▶️</a>
+        <a href="#">🎵</a>
+        <a href="#">📷</a>
+      </div>
+
+      <p style="opacity:0.6; font-size:0.9rem;">
+        © 2026 RyanHarts Devs. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
